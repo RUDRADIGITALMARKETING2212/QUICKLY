@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quickly Portal - Light</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5; /* Light background */
+      color: #333; /* Dark text for contrast */
+      text-align: center;
+    }
+
+    h1 {
+      background-color: #00aaff;
+      padding: 20px;
+      margin: 0;
+      font-size: 36px;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+
+    h2 {
+      margin: 20px 0;
+      font-size: 28px;
+      color: #ff3333;
+    }
+
+    /* Marquee styles */
+    .marquee-container {
+      width: 100%;
+      overflow: hidden;
+      background: #e0e0e0;
+      color: #007bff;
+      font-size: 20px;
+      white-space: nowrap;
+      box-sizing: border-box;
+      padding: 10px 0;
+    }
+
+    .marquee-text {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scroll 20s linear infinite;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* Clickable boxes */
+    .click-container {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      margin: 30px 0;
+      flex-wrap: wrap;
+    }
+
+    .click-box {
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      transition: 0.3s ease-in-out;
+      cursor: pointer;
+      color: #333;
+      font-weight: bold;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .click-box:hover {
+      box-shadow: 0 0 25px rgba(0,170,255,0.6);
+      transform: scale(1.05);
+    }
+
+    .click-box img {
+      width: 160px;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>QUICKLY</h1>
+
+  <div class="marquee-container">
+    <div class="marquee-text">
+      "The journey is the destination, not just the place you reach." 🌍✈️ 
+      "Wishing you a safe and memorable journey filled with new adventures and beautiful experiences!" ✈️🌏
+    </div>
+  </div>
+
+  <h2>CHOOSE HOW I CAN HELP YOU</h2>
+
+  <div class="click-container">
+    <a href="driver.html" target="_blank">
+      <div class="click-box">
+        <img src="DRIVER.JPG.png" alt="Driver">
+        I AM DRIVER
+      </div>
+    </a>
+
+    <a href="costumerlogin.html" target="_blank">
+      <div class="click-box">
+        <img src="TRAVEELER.JPG.png" alt="Passenger">
+        I AM PASSENGER
+      </div>
+    </a>
+  </div>
+
+</body>
+</html>

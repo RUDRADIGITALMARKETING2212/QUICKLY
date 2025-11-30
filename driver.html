@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUICKLY DRIVER REGISTRATION</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #ebf3ff;
+    }
+
+    /* LOGO */
+    .logo {
+      position: fixed;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 8px 12px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    .logo img {
+      height: 80px;
+    }
+
+    /* FORM CONTAINER */
+    .container {
+      width: 90%;
+      max-width: 450px;
+      margin: 150px auto 20px;
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    .container h2 {
+      text-align: center;
+      color: blue;
+      margin-bottom: 20px;
+    }
+
+    /* INPUT FIELDS */
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 5px rgba(0,123,255,0.4);
+    }
+
+    /* UPLOAD FIELD */
+    .upload-label {
+      font-weight: bold;
+      padding-top: 10px;
+    }
+
+    /* BUTTON */
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: blue;
+      color: white;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: darkblue;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="logo.png" alt="Logo">
+  </div>
+
+  <!-- DRIVER REGISTRATION FORM -->
+  <div class="container">
+    <h2>Driver Registration</h2>
+
+    <!-- Personal Details -->
+    <input type="text" placeholder="Full Name" required>
+    <input type="number" placeholder="Phone Number" required>
+    <input type="email" placeholder="Email (optional)">
+    <input type="text" placeholder="Address" required>
+    <input type="number" placeholder="Age" required>
+
+    <!-- Verification Documents -->
+    <div class="upload-label">Upload Aadhaar Card</div>
+    <input type="file" accept="image/*" required>
+
+    <div class="upload-label">Upload PAN Card</div>
+    <input type="file" accept="image/*" required>
+
+    <div class="upload-label">Upload Driving License</div>
+    <input type="file" accept="image/*" required>
+
+    <div class="upload-label">Upload Vehicle RC</div>
+    <input type="file" accept="image/*" required>
+
+    <!-- Vehicle Details -->
+    <select required>
+      <option value="">Select Vehicle Type</option>
+      <option>Bike</option>
+      <option>Scooter</option>
+      <option>Auto</option>
+      <option>Taxi / Car</option>
+    </select>
+
+    <input type="text" placeholder="Vehicle Brand" required>
+    <input type="text" placeholder="Vehicle Model" required>
+    <input type="text" placeholder="Vehicle Number" required>
+
+    <!-- Bank Details -->
+    <input type="text" placeholder="Bank Account Holder Name" required>
+    <input type="number" placeholder="Bank Account Number" required>
+    <input type="text" placeholder="IFSC Code" required>
+    <input type="text" placeholder="UPI ID (optional)">
+
+   <div class="click-container">
+    <a href="QUICKLY.html" target="_blank">
+      <div class="click-box">
+       <button class="btn">Login</button>
+   </div>
+
+  </div>
+
+</body>
+</html>

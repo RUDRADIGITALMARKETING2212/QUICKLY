@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUICKLY LOGIN</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #eef6ff;
+    }
+
+    /* LOGO TOP CENTER */
+    .logo {
+      position: fixed;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 10px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    .logo img {
+      height: 90px;
+      width: auto;
+    }
+
+    /* LOGIN BOX */
+    .container {
+      width: 350px;
+      margin: 180px auto 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    .container h2 {
+      text-align: center;
+      color: blue;
+      margin-bottom: 20px;
+    }
+
+    /* INPUT FIELDS */
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      font-size: 16px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 5px rgba(0,123,255,0.5);
+    }
+
+    /* LOGIN BUTTON */
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: blue;
+      color: white;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: darkblue;
+    }
+
+    /* FORGOT PASSWORD */
+    .forgot {
+      text-align: right;
+      margin-top: 5px;
+    }
+    .forgot a {
+      color: blue;
+      text-decoration: none;
+    }
+    .forgot a:hover {
+      text-decoration: underline;
+    }
+
+    /* SIGNUP */
+    .signup {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .signup a {
+      color: darkblue;
+      font-weight: bold;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="logo.png" alt="Logo">
+  </div>
+
+  <!-- LOGIN FORM -->
+  <div class="container">
+    <h2>QUICKLY LOGIN</h2>
+
+    <input type="email" placeholder="Enter Email" required>
+    <input type="password" placeholder="Enter Password" required>
+
+    <div class="forgot"><a href="#">Forgot Password?</a></div>
+<div class="click-container">
+    <a href="QUICKLY.html" target="_blank">
+      <div class="click-box">
+       <button class="btn">Login</button>
+   </div>
+
+    <div class="signup">
+      Don’t have an account? <a href="#">Sign Up</a>
+    </div>
+  </div>
+
+</body>
+</html>

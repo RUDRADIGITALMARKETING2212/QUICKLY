@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clickable Photo Center</title>
+
+  <style>
+    /* Body styles to center content */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #ffffff; /* Dark background */
+      font-family: Arial, sans-serif;
+    }
+
+    /* Center Photo Box */
+    .click-box{
+      padding: 20px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 0 30px rgba(0,255,255,0.6);
+      transition: 0.3s ease-in-out;
+    }
+
+    /* Glow Hover */
+    .click-box:hover{
+      box-shadow: 0 0 45px rgba(0,255,255,1);
+      transform: scale(1.05);
+    }
+
+    /* Image */
+    .click-box img{
+      width: 160px;
+      height: auto;
+      display: block;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="main.html" target="_blank">
+    <div class="click-box">
+      <img src="logo.png" alt="Logo">
+    </div>
+  </a>
+
+</html>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QUICKLY Professional Login</title>
+<style>
+  /* BODY & BACKGROUND */
+  body{
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color:#fff;
+  }
+
+  /* CONTAINER */
+  .container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width: 350px;
+  }
+
+  /* LOGO */
+  .logo img{
+    width: 100px;
+    margin-bottom: 10px;
+  }
+
+  /* MARQUEE */
+  marquee{
+    width:100%;
+    background: rgba(0,255,255,0.2);
+    color:#0ff;
+    font-weight:bold;
+    padding:5px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,255,255,0.4);
+  }
+
+  /* FORM CARD */
+  .card{
+    background: rgba(255,255,255,0.05);
+    padding:30px 25px;
+    border-radius:20px;
+    width:100%;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 30px rgba(0,255,255,0.2);
+    border:1px solid rgba(255,255,255,0.1);
+    transition: transform 0.3s;
+  }
+
+  .card:hover{ transform: scale(1.02); }
+
+  /* TITLES */
+  .card h2{
+    text-align:center;
+    color:#0ff;
+    text-shadow: 0 0 10px #0ff;
+    margin-bottom:20px;
+  }
+
+  /* INPUTS */
+  .card input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:12px;
+    background: rgba(255,255,255,0.1);
+    color:#fff;
+    outline:none;
+    font-size:14px;
+    box-shadow:0 0 8px rgba(0,255,255,0.2);
+    transition:0.3s;
+  }
+
+  .card input:focus{
+    background: rgba(255,255,255,0.2);
+    box-shadow:0 0 20px rgba(0,255,255,0.7);
+    transform: translateY(-2px);
+  }
+
+  /* BUTTON */
+  .card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    font-weight:700;
+    color:#02121a;
+    background: linear-gradient(90deg,#06f,#0ff);
+    box-shadow:0 0 20px rgba(0,255,255,0.6);
+    cursor:pointer;
+    margin-top:10px;
+    transition:0.3s;
+  }
+
+  .card button:hover{
+    transform: scale(1.05);
+    box-shadow:0 0 35px rgba(0,255,255,1);
+  }
+
+  /* LINKS */
+  .card a{
+    display:block;
+    text-align:center;
+    margin-top:12px;
+    font-size:13px;
+    color:#0ff;
+    text-decoration:none;
+  }
+
+  .card a:hover{ text-decoration:underline; }
+
+  /* TOGGLE FORMS */
+  .form-section{ display:none; }
+  .form-section.active{ display:block; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="Screenshot 2025-11-30 000743.png" alt="QUICKLY Logo">
+  </div>
+
+  <!-- MARQUEE -->
+  <marquee behavior="scroll" direction="left">“Travel far enough, and you’ll meet yourself.”</marquee>
+
+  <!-- LOGIN FORM -->
+  <div class="card form-section active" id="loginForm">
+    <h2>Login</h2>
+    <form>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Sign In</button>
+      <a href="#" onclick="toggleForms('forgot')">Forgot Password?</a>
+      <a href="#" onclick="toggleForms('register')">Create Account</a>
+    </form>
+  </div>
+
+  <!-- FORGOT PASSWORD FORM -->
+  <div class="card form-section" id="forgotForm">
+    <h2>Forgot Password</h2>
+    <form>
+      <input type="email" placeholder="Enter your registered email" required>
+      <button type="submit">Reset Password</button>
+      <a href="#" onclick="toggleForms('login')">Back to Login</a>
+    </form>
+  </div>
+
+  <!-- REGISTRATION FORM -->
+  <div class="card form-section" id="registerForm">
+    <h2>Register</h2>
+    <form>
+     <div class="form-card" role="region" aria-label="Contact form">
+    <div class="form-header">
+      <div class="logo-badge">Q</div>
+      <div>
+        <div class="form-title">Get in touch</div>
+        <div class="form-sub">Fill the form below — we will respond soon.</div>
+      </div>
+    </div>
+
+    <form action="#" method="post" enctype="multipart/form-data" novalidate>
+      <div class="grid">
+        <div>
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Anand Shukla" required>
+        </div>
+
+        <div>
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+91 9xxxxxxxxx" pattern="[0-9+\-\s]+" >
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="example@mail.com" required>
+        </div>
+
+        <div>
+          <label for="service">Service Interested</label>
+          <select id="service" name="service" >
+            <option value="">Select</option>
+            <option>Website Design</option>
+            <option>Resume / Cover Letter</option>
+            <option>ID / Certificate Generator</option>
+            <option>Digital Marketing</option>
+          </select>
+        </div>
+
+        <div class="full">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Write your message..." ></textarea>
+        </div>
+
+        <div>
+          <label for="file">Attach file (optional)</label>
+          <input id="file" name="file" type="file" accept="image/*,.pdf">
+        </div>
+
+        <div>
+          <label>&nbsp;</label>
+          <div class="small">Preferred callback time</div>
+          <input name="time" type="text" placeholder="e.g. After 6 PM" >
+        </div>
+
+        <div class="full" style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:8px;">
+          <div class="hint">We respect your privacy — no spam.</div>
+          <div class="row-right">
+            <button type="reset" class="btn secondary">Reset</button>
+            <button type="submit" class="btn">Send</button>
+          </div>
+        </div>
+      </div>
+    </form>
+    </form>
+  </div>
+
+</div>
+
+<script>
+  function toggleForms(form){
+    document.querySelectorAll('.form-section').forEach(f => f.classList.remove('active'));
+    if(form === 'login') document.getElementById('loginForm').classList.add('active');
+    if(form === 'forgot') document.getElementById('forgotForm').classList.add('active');
+    if(form === 'register') document.getElementById('registerForm').classList.add('active');
+  }
+</script>
+
+</body>
+</html>

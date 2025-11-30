@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quickly – Ride Booking</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+        h1{
+            background-color: yellow;
+            text-align: center;
+            padding: 15px;
+            margin: 0;
+            font-size: 40px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        /* NAVIGATION */
+        .link{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px;
+            background: black;
+        }
+        .link a{
+            color: yellow;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        h2, h3{
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* FORM BOX */
+        .form-box{
+            width: 80%;
+            max-width: 400px;
+            margin: auto;
+            margin-top: 20px;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+        }
+        input{
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: 1px solid #999;
+            font-size: 16px;
+        }
+        button{
+            width: 100%;
+            padding: 12px;
+            background: black;
+            color: yellow;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        button:hover{
+            opacity: 0.8;
+        }
+
+        /* SERVICES */
+        .services{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+        .services img{
+            width: 170px;
+            height: 170px;
+            object-fit: contain;
+            border-radius: 10px;
+            background: white;
+            padding: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        /* EMERGENCY BOX */
+        .emergency-box{
+            width: 90%;
+            max-width: 450px;
+            margin: 30px auto;
+            background: #fff8d1;
+            padding: 20px;
+            border-left: 8px solid red;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        
+        /* ABOUT, BLOGS, CONTACT SECTION */
+        .section{
+            width: 90%;
+            max-width: 700px;
+            margin: 40px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>QUICKLY</h1>
+
+    <!-- NAVIGATION LINKS -->
+    <div class="link">
+        <a href="about.html">About</a>
+        <a href="#blogs">Blogs</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <h2>FROM WHERE TO WHERE YOUR JOURNEY</h2>
+
+    <!-- RIDE BOOKING FORM -->
+    <div class="form-box">
+        <form>
+            <input type="text" placeholder="ENTER YOUR CURRENT LOCATION">
+            <input type="text" placeholder="WHERE DO YOU WANT TO GO?">
+            <button type="submit">BOOK NOW</button>
+        </form>
+    </div>
+
+    <h3>OUR SERVICES</h3>
+    <div class="services">
+        <img src="E.png" alt="Electric Ride">
+        <img src="CAR.png" alt="Car Ride">
+        <img src="BIKE.png" alt="Bike Ride">
+        <img src="AUTO.png" alt="Auto Ride">
+    </div>
+
+    <!-- EMERGENCY SECTION -->
+    <div class="emergency-box">
+        <h3>THE SPECIAL OFFER OF MY COMPANY</h3>
+        <h4>IF YOU ARE IN EMERGENCY MODE</h4>
+        <p>Please select your city:</p>
+
+        <select class="city-select">
+            <option>Select City</option>
+            <option>Prayagraj</option>
+            <option>Lucknow</option>
+            <option>Varanasi</option>
+            <option>Kanpur</option>
+            <option>Delhi</option>
+        </select>
+
+        <br><br>
+
+        <label>
+            <input type="checkbox"> Enable Emergency Voice Alert System
+        </label>
+    </div>
+
+  
+
+    <!-- BLOG SECTION -->
+    <div id="blogs" class="section">
+        <h2>BLOGS</h2>
+        <p>🚀 Quickly is bringing a new revolution in ride booking with emergency alert features.  
+        Soon we will launch more services like live tracking, SOS button, medical help and more.</p>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <div id="contact" class="section">
+        <h2>CONTACT US</h2>
+        <p>📍 Prayagraj, Uttar Pradesh  
+        📞 +91 9812345678  
+        📧 quicklysupport@gmail.com</p>
+    </div>
+
+</body>
+</html>
